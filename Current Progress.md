@@ -1,12 +1,12 @@
 # Certification Roadmap Tracker
 
-Global Progress: 1.2%
+Global Progress: [1.4%]
 
 [░░░░░░░░░░░░░░░░░░░░] 
 
 ### 1. PJPT Certification Path
 
-Practical Ethical Hacking Course (PEH) [24%]
+Practical Ethical Hacking Course (PEH) [28%]
 
 [██░░░░░░░░]
 
