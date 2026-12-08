@@ -10,7 +10,7 @@
 
 ## Phase 1 — Foundations
 
-- **PEH Course** · *(reading: TCP/IP Illustrated, Vol. 1 — Stevens/Fall, 2nd ed.)*
+- **PEH Course**
 
 ### 🎯 → PJPT Certification
 
